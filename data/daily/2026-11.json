@@ -1,5 +1,14 @@
 [ 
   {
+    "date": "2026-11-30",
+    "amounts": {
+      "lun": { "stock": 13560, "fund": 0 },
+      "lei": { "stock": 21467.2, "fund": 0 },
+      "jian": { "stock": 0, "fund": 0 },
+      "chao": { "stock": 1059.12, "fund": 0 }
+    }
+  },  
+  {
     "date": "2026-11-27",
     "amounts": {
       "lun": { "stock": 37810, "fund": 0 },
