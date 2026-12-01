@@ -9,7 +9,7 @@
 - 新增 `data/daily/2026-12.json`，预填 12 月 1 日四人的股票和基金字段，均为 `null`，等待录入实际盈亏。
 - 快进同步 GitHub main `d312b55`，确认 11 月 30 日记录已修正并保留全部 21 条十一月记录。
 - 在最新数据上运行 `pnpm check`，28 项测试、生产构建和导出检查通过，共汇总 60 条每日记录和 1 条校准记录。`git diff --check` 通过。
-- 随本次提交交付，推送后由 GitHub Actions 部署。
+- GitHub Pages 已部署提交 `034d302`（[成功工作流](https://github.com/Arreylalala/four-friends-stock-league/actions/runs/46596924412)）。首页返回 HTTP 200，线上 JSON 与本地导出一致，包含 11 月 30 日修正及 12 月 1 日四人的待结算记录。
 
 ## 2026-11-03 · 新增十一月每日记录文件
 
