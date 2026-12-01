@@ -4,8 +4,8 @@
     "amounts": {
       "lun": { "stock": 13560, "fund": 0 },
       "lei": { "stock": 21467.2, "fund": 0 },
-      "jian": { "stock": 0, "fund": 0 },
-      "chao": { "stock": 1059.12, "fund": 0 }
+      "jian": { "stock": , "fund": 626.7 },
+      "chao": { "stock": 1059.12, "fund": 242.01 }
     }
   },  
   {
