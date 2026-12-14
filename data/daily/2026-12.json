@@ -1,4 +1,49 @@
-[
+[   
+  {
+    "date": "2026-12-11",
+    "amounts": {
+      "lun": { "stock": -3530, "fund": 0 },
+      "lei": { "stock": -8913.2, "fund": 0 },
+      "jian": { "stock": 0, "fund": 645.62 },
+      "chao": { "stock": -266, "fund": 365.62 }
+    }
+  }, 
+  {
+    "date": "2026-12-10",
+    "amounts": {
+      "lun": { "stock": 0, "fund": 0 },
+      "lei": { "stock": 0, "fund": 0 },
+      "jian": { "stock": 0, "fund": 0 },
+      "chao": { "stock": 0, "fund": 0 }
+    }
+  },  
+  {
+    "date": "2026-12-09",
+    "amounts": {
+      "lun": { "stock": 0, "fund": 0 },
+      "lei": { "stock": 0, "fund": 0 },
+      "jian": { "stock": 0, "fund": 0 },
+      "chao": { "stock": 0, "fund": 0 }
+    }
+  },   
+  {
+    "date": "2026-12-08",
+    "amounts": {
+      "lun": { "stock": 0, "fund": 0 },
+      "lei": { "stock": 0, "fund": 0 },
+      "jian": { "stock": 0, "fund": 0 },
+      "chao": { "stock": 0, "fund": 0 }
+    }
+  },
+  {
+    "date": "2026-12-07",
+    "amounts": {
+      "lun": { "stock": 0, "fund": 0 },
+      "lei": { "stock": 0, "fund": 0 },
+      "jian": { "stock": 0, "fund": 0 },
+      "chao": { "stock": 0, "fund": 0 }
+    }
+  },
   {
     "date": "2026-12-04",
     "amounts": {
