@@ -47,10 +47,10 @@
   {
     "date": "2026-12-08",
     "amounts": {
-      "lun": { "stock": 0, "fund": 0 },
-      "lei": { "stock": 0, "fund": 0 },
-      "jian": { "stock": 0, "fund": 0 },
-      "chao": { "stock": 0, "fund": 0 }
+      "lun": { "stock": 4074, "fund": 0 },
+      "lei": { "stock": 7896.5, "fund": 0 },
+      "jian": { "stock": -336.2, "fund": 0 },
+      "chao": { "stock": 151.8, "fund": -180.96 }
     }
   },
   {
