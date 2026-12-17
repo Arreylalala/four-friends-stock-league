@@ -5,7 +5,7 @@
       "lun": { "stock": 3480, "fund": 0 },
       "lei": { "stock": 4720.5, "fund": 0 },
       "jian": { "stock": 0, "fund": 0 },
-      "chao": { "stock": 0, "fund": -126.9 }
+      "chao": { "stock": -126.9, "fund": 0 }
     }
   },  
   {
