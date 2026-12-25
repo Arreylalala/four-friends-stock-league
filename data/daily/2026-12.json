@@ -1,11 +1,29 @@
 [ 
   {
+    "date": "2026-12-25",
+    "amounts": {
+      "lun": { "stock": 0, "fund": 0 },
+      "lei": { "stock": -8768, "fund": 0 },
+      "jian": { "stock": 0, "fund": 0 },
+      "chao": { "stock": -579.5, "fund": 0 }
+    }
+  }, 
+  {
+    "date": "2026-12-24",
+    "amounts": {
+      "lun": { "stock": -413.15, "fund": 0 },
+      "lei": { "stock": 921.4, "fund": 0 },
+      "jian": { "stock": 0, "fund": 252.3 },
+      "chao": { "stock": 266.6, "fund": 130.27 }
+    }
+  }, 
+  {
     "date": "2026-12-23",
     "amounts": {
       "lun": { "stock": -1765, "fund": 0 },
       "lei": { "stock": -11522.5, "fund": 0 },
-      "jian": { "stock": 0, "fund": 0 },
-      "chao": { "stock": -384.6, "fund": 0 }
+      "jian": { "stock": 0, "fund": -369.88 },
+      "chao": { "stock": -384.6, "fund": -128.54 }
     }
   }, 
   {
